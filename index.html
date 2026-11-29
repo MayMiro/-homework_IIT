@@ -1,21 +1,136 @@
-<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="MODE — независимый fashion-журнал о стиле, образах и визуальной культуре.">
-<link rel="icon" type="image/png" href="images/favicon.png"><link rel="stylesheet" href="css/style.css"><script src="scripts/main.js" defer></script><title>Главная | MODE</title></head><body>
-<header class="masthead"><div class="edition">Independent fashion journal · Issue 01 · 2026</div><h1>MODE</h1><div class="tagline">Style / Culture / Perspective</div></header>
-<nav aria-label="Основная навигация"><a href="index.html" aria-current="page">Главная</a><a href="gallery.html">Редакция</a><a href="audio.html">Аудио</a><a href="video.html">Видео</a></nav>
-<div class="layout"><main><div class="kicker">Главная история · Выпуск 01</div>
-<div class="hero"><img src="images/cover.jpg" alt="Монохромная fashion-съёмка: модель в архитектурном образе"><div class="hero-copy">
-<div class="issue">The new uniform / 01</div><h2>Форма. Линия. Характер.</h2>
-<p class="lead">Мода начинается с отношения к деталям. Исследуем силуэт, контраст и свободу самовыражения.</p>
-<p>Первый выпуск MODE посвящён выразительной простоте и современному прочтению классического гардероба.</p>
-<a class="text-link" href="gallery.html">Смотреть редакцию →</a></div></div>
-<div class="kicker">Выбор редакции</div><h2>В фокусе номера</h2>
-<div class="cards">
-<article class="card"><img src="images/editorial_1.jpg" alt="Монохромный образ с чёрным жакетом"><h3>Сила силуэта</h3><p>Чёткая форма и уверенная простота.</p></article>
-<article class="card"><img src="images/detail_2.jpg" alt="Белый жакет в студийной съёмке"><h3>Белое пространство</h3><p>Свет, фактура и архитектура образа.</p></article>
-<article class="card"><img src="images/look_3.jpg" alt="Редакционный портрет в белом"><h3>Новая классика</h3><p>Когда сдержанность становится заявлением.</p></article>
-</div></main><aside>
-<div class="kicker">В этом выпуске</div><h3>Новая эстетика</h3><p>Минимализм, выразительный силуэт и внимание к деталям.</p><hr class="side-rule">
-<div class="kicker">Рубрики</div><ul><li>Fashion stories</li><li>Редакционные съёмки</li><li>Стиль и детали</li></ul><hr class="side-rule">
-<div class="kicker">Выпуск № 01</div><p>Осень / Зима 2026</p><p>Независимый взгляд на современную моду.</p>
-</aside></div><footer>MODE — THE FASHION JOURNAL · © <span data-year>2026</span></footer></body></html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Кофейня «Уголок» — визитка</title>
+<style>
+  :root{
+    --brown:#3b2417; --cream:#f5ede0; --accent:#b5651d; --muted:#7a6a5a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:Georgia,'Times New Roman',serif;
+    background:var(--cream); color:var(--brown); line-height:1.6;
+  }
+  header{
+    background:linear-gradient(135deg,#3b2417,#5c3a26);
+    color:var(--cream); padding:clamp(2rem,6vw,4rem) 1rem;
+    text-align:center;
+  }
+  header h1{font-size:clamp(2rem,7vw,3.5rem); letter-spacing:.05em}
+  header p{margin-top:.5rem; color:#d9c7af; font-size:clamp(1rem,3vw,1.25rem)}
+  nav{
+    background:var(--accent); display:flex; flex-wrap:wrap;
+    justify-content:center; gap:.5rem 1.5rem; padding:.75rem 1rem;
+    position:sticky; top:0; z-index:10;
+  }
+  nav a{color:#fff; text-decoration:none; font-weight:bold; padding:.25rem .5rem}
+  nav a:hover{text-decoration:underline}
+  main{max-width:900px; margin:0 auto; padding:1.5rem 1rem 3rem}
+  section{margin-bottom:2.5rem}
+  section h2{
+    color:var(--accent); font-size:clamp(1.4rem,4vw,2rem);
+    border-bottom:2px solid var(--accent); padding-bottom:.3rem; margin-bottom:1rem;
+  }
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem}
+  .card{
+    background:#fff; border:1px solid #e3d6c0; border-radius:8px;
+    padding:1.25rem; box-shadow:0 2px 6px rgba(0,0,0,.05);
+  }
+  .card h3{color:var(--brown); margin-bottom:.5rem}
+  .price{color:var(--accent); font-weight:bold; font-size:1.15rem}
+  table{width:100%; border-collapse:collapse; background:#fff; margin-top:.5rem}
+  th,td{border:1px solid #e3d6c0; padding:.6rem .8rem; text-align:left}
+  th{background:var(--brown); color:var(--cream)}
+  tr:nth-child(even){background:#faf3e8}
+  .contact{
+    background:#fff; border-radius:8px; padding:1.25rem;
+    border-left:4px solid var(--accent);
+  }
+  footer{
+    background:var(--brown); color:var(--cream); text-align:center;
+    padding:1.5rem 1rem; font-size:.9rem;
+  }
+  @media(max-width:640px){
+    table{font-size:.85rem}
+    th,td{padding:.4rem .5rem}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Кофейня «Уголок»</h1>
+  <p>Свежеобжаренные зёрна · авторские напитки · уютная атмосфера</p>
+</header>
+<nav>
+  <a href="#about">О нас</a>
+  <a href="#menu">Меню</a>
+  <a href="#prices">Цены</a>
+  <a href="#contacts">Контакты</a>
+</nav>
+<main>
+  <section id="about">
+    <h2>О нас</h2>
+    <p>Кофейня «Уголок» открылась в 2023 году в центре Москвы. Мы обжариваем зерно малыми партиями каждую неделю, чтобы каждая чашка раскрывала максимум вкуса. В меню — классические эспрессо-напитки, авторские сезонные рецепты и домашняя выпечка.</p>
+    <p>У нас можно выпить кофе с собой, посидеть с ноутбуком за большим столом у окна или встретиться с друзьями в мягких креслах.</p>
+  </section>
+
+  <section id="menu">
+    <h2>Меню</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Эспрессо</h3>
+        <p>Классический итальянский шот. Плотная пенка, насыщенный вкус.</p>
+        <p class="price">180 ₽</p>
+      </div>
+      <div class="card">
+        <h3>Капучино</h3>
+        <p>Эспрессо с взбитым молоком. Бархатистая молочная пена.</p>
+        <p class="price">240 ₽</p>
+      </div>
+      <div class="card">
+        <h3>Раф</h3>
+        <p>Авторский сливочный раф с ванилью и тростниковым сахаром.</p>
+        <p class="price">290 ₽</p>
+      </div>
+      <div class="card">
+        <h3>Флэт уайт</h3>
+        <p>Двойной эспрессо с тонким слоем микропены. Для ценителей.</p>
+        <p class="price">270 ₽</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices">
+    <h2>Прайс-лист</h2>
+    <table>
+      <thead>
+        <tr><th>Напиток</th><th>Объём</th><th>Цена, ₽</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Эспрессо</td><td>30 мл</td><td>180</td></tr>
+        <tr><td>Американо</td><td>200 мл</td><td>200</td></tr>
+        <tr><td>Капучино</td><td>180 мл</td><td>240</td></tr>
+        <tr><td>Латте</td><td>300 мл</td><td>260</td></tr>
+        <tr><td>Раф</td><td>300 мл</td><td>290</td></tr>
+        <tr><td>Флэт уайт</td><td>200 мл</td><td>270</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="contacts">
+    <h2>Контакты</h2>
+    <div class="contact">
+      <p><strong>Адрес:</strong> Москва, ул. Примерная, д. 12</p>
+      <p><strong>Телефон:</strong> +7 (495) 123-45-67</p>
+      <p><strong>Часы работы:</strong> Пн–Вс, 08:00–22:00</p>
+      <p><strong>Email:</strong> hello@ugolok.coffee</p>
+    </div>
+  </section>
+</main>
+<footer>
+  © 2026 Кофейня «Уголок» · Статический сайт для GitHub Pages · Лабораторная работа №7
+</footer>
+</body>
+</html>
